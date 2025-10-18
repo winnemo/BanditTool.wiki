@@ -82,14 +82,14 @@ Insbesondere finden Sie hier die Protokolle unserer **Sprint Retrospektiven**, d
 ### Was lief nicht so gut?
 
 * Wenig Zeit in so einem kurzen Sprint durch andere Verpflichtungen
-* **Gauss** hat Probleme gemacht
+* **Gauss** ist zwar von der Technik implementiert aber noch nicht im Design
 * Stakeholder hat bemerkt, dass noch im Design wenige Verbesserungen stecken, wie der überflüssige Platz bei den einzelnen Kaffeebohnen
 
 ### Wie können wir uns verbessern?
 
 * Mehr Hilfsinformationen bereitstellen, die der Benutzer benötigen könnte für ein besseres Verständnis
 * Beim Design den „Feinschliff“ vornehmen
-* Den Fehler mit **Gauss** beheben
+* Gauss in dem Design implementieren
 * Weitere Funktionalitäten einbauen
 
 ---
@@ -101,7 +101,7 @@ Insbesondere finden Sie hier die Protokolle unserer **Sprint Retrospektiven**, d
 **Was wurde in der Wrap-up Phase konkret erreicht?**
 
 * **Finalisierung des Designs:** Umsetzung letzter Verbesserungen am User Interface ("Feinschliff"), Behebung des überflüssigen Platzes bei den Kaffeebohnen.
-* **Behebung technischer Probleme:** Der Fehler mit dem **Gauss**-Banditen wurde behoben.
+* **Behebung des fehlenden Gauss:** Gauss wurde in das Design implementiert.
 * **Implementierung fehlender Kern-Algorithmen:** Erfolgreiche Integration von UCB und Thompson Sampling, um die Projektanforderungen zu erfüllen.
 * **Code-Stabilisierung:** Behebung letzter bekannter Bugs und allgemeines Aufräumen des Codes für die Abgabe.
 
